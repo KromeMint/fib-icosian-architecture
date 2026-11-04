@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "randomized_trials": 80,
+  "checks": {
+    "tree": 148800,
+    "node_read": 9600,
+    "anchor": 800,
+    "point": 320,
+    "propagate": 320,
+    "boundary": 320,
+    "overflow": 1,
+    "sign": 80
+  },
+  "failures": 0,
+  "max_absolute_seed_derived_coefficient": 10573734,
+  "correlation_kind": "exact signed golden dot of two reconstructed payload quaternions, NOT original static 5-class magnitude_cpu",
+  "storage_bits_nominal": {
+    "4x2x8x32_seed_bits": 2048,
+    "four_5bit_offsets": 20,
+    "base_total": 2068,
+    "per_point_or_propagated_edit_bits_without_kind": 261,
+    "edit_kind_bit": 1
+  },
+  "limitations": [
+    "No RTL synthesis or simulation",
+    "Python generates arbitrary-node outputs on demand: not constant-time or free",
+    "Seed representation only compresses recurrence-constrained sequences",
+    "Sparse edits require independent storage",
+    "Signed dot and squared dot are not the 600-cell magnitude_cpu static node-to-node unit-vertex alphabet",
+    "Arbitrary magnitude observation cannot distinguish global sign",
+    "Fixed coefficient width causes overflow; explicit checked_read rejects it",
+    "Difference depth is open and masks periodic wrap"
+  ]
+}

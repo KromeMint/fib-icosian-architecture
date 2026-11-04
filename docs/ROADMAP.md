@@ -9,3 +9,7 @@
 **Gate D — physical KV260:** pin tool and board versions, build bitstream, capture IO and timing traces, collect thermal/power measurement including idle baseline. Archive source SHA, XDC and reports.
 
 **Gate E — memory capability:** define independently writable information and reconstruction oracle; quantify capacity versus seed redundancy and error model. Do not multiply distinguishable trajectories to imply more stored entropy.
+
+## Current experimental candidate — compact registered seed decoder (2026-11-04)
+
+See [`../prototypes/seed_decoder_120/`](../prototypes/seed_decoder_120/). Next, translate the verified direct Fibonacci index/depth rule into *clocked* RTL, separately account for integer multiplication, fast doubling latency and overflow, use an actual movable signed-payload correlation datapath, and synthesize against the full 120-node materialized reference at equal read rates. Preserve the distinction between recoverable correlated data and independently writable words. Current artifact is an exact Python model, not timing-verified RTL.

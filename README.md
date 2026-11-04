@@ -83,3 +83,7 @@ scripts/                     One-command Python reproducibility runner
 ## Source, rights and scope
 
 This is an independent **private research staging project** derived from work in [`KromeMint/icosian-lattice-computer`](https://github.com/KromeMint/icosian-lattice-computer). The upstream operator constants and permutation semantics are attributed there. **No public release or relicensing is authorized by this staging package**; see [`NOTICE.md`](NOTICE.md). Keep repository visibility **private** unless the owner explicitly changes that decision.
+
+## Follow-up: seed-registered arbitrary node/depth decoder (2026-11-04)
+
+The [seed_decoder_120 model](prototypes/seed_decoder_120/) tests a more compact representation of the same recurrence-constrained four-loop workload: eight golden-quaternion seeds plus four index offsets, arbitrary-node and arbitrary finite-difference depth queries, one-off or propagated edits, and movable **payload** correlation. A direct `tree_fast` read uses `Δ^k Q(i)=Q(i-k)` for unmodified strings; sparse corrections are computed analytically. Deterministic Python tests verify 148,800 tree cells and 9,600 arbitrary physical-node reads, with edited and sign-sensitive controls. The 2,068-bit base count excludes datapath and injection memory and is not an arbitrary-data capacity claim. **No hardware area or timing is asserted.**
