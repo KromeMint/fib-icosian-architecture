@@ -1,3 +1,4 @@
+from pathlib import Path
 #!/usr/bin/env python3
 """Exact software reference test for golden-quaternion compute + reversible state holding.
 
@@ -89,5 +90,5 @@ result={
 "example":example,
 "caveats":["All computation is exact software reference math; no new RTL simulation.","The four signed real-component observations are not yet wired as payload readout in magnitude_cpu.sv.","The product is stored in a modeled register; no independent memory expansion or performance advantage is demonstrated.","Finite RTL word widths and overflow were not modeled."]}
 assert all(v==loops for v in result['passes'].values()), result
-with open('/mnt/data/golden_compute_memory_integrated_results.json','w') as f:json.dump(result,f,indent=2)
+with open(str(Path(__file__).resolve().parents[1]/'results/golden_compute_memory_integrated_results.json'),'w') as f:json.dump(result,f,indent=2)
 print(json.dumps({k:v for k,v in result.items() if k!='example'},indent=2))

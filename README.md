@@ -43,7 +43,7 @@ sudo python3 -m pip install -r requirements.txt
 sudo python3 scripts/run_checks.py
 ```
 
-This invokes the lightweight exact-model checks, with per-test timeout and an explicit status summary. Some exploratory scripts are long-running: the runner distinguishes completed, failed, and timed-out checks. The stored JSON reports in `results/` and prototype subdirectories are earlier run records, **not** a substitute for running the programs again. See [`docs/REPRODUCE.md`](docs/REPRODUCE.md).
+This invokes the lightweight exact-model checks; add `--extended` for expensive symbolic injection/dual-projection cases, with per-test timeout and an explicit status summary. Some exploratory scripts are long-running: the runner distinguishes completed, failed, and timed-out checks. The stored JSON reports in `results/` and prototype subdirectories are earlier run records, **not** a substitute for running the programs again. See [`docs/REPRODUCE.md`](docs/REPRODUCE.md).
 
 ### RTL simulation (not yet verified)
 

@@ -1,3 +1,4 @@
+from pathlib import Path
 """Exact Q(phi) simulation of fixed/movable golden-quaternion observers and Fibonacci overlay.
 
 Based on the generator numerators in rtl/golden_tick.sv. NOT an RTL or silicon test.
@@ -152,4 +153,4 @@ def validate():
 
 if __name__=='__main__':
     res=validate();print(json.dumps(res,indent=2));
-    with open('/mnt/data/golden_fib_coordinate_results.json','w') as f:json.dump(res,f,indent=2)
+    with open(str(Path(__file__).resolve().parents[1]/'results/golden_fib_coordinate_results.json'),'w') as f:json.dump(res,f,indent=2)

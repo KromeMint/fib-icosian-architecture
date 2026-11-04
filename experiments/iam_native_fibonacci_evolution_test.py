@@ -1,12 +1,13 @@
 """Native Fibonacci state-evolution test on exact Q(phi) quaternions.
 Generators are mirrored from KromeMint/icosian-lattice-computer/rtl/golden_tick.sv.
 This is an exact software model, NOT RTL synthesis or KV260 verification.
-Run: python /mnt/data/iam_native_fibonacci_evolution_test.py
+Run: python experiments/iam_native_fibonacci_evolution_test.py
 """
 from __future__ import annotations
+from pathlib import Path
 import json, sys
 from random import Random
-sys.path.insert(0, '/mnt/data')
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from golden_fib_coordinate_test import (G,Z,ONE,PHI,qadd,qneg,qscale,tick,evolve,sample_quaternion)
 
 ZERO=(Z,)*4
@@ -112,6 +113,6 @@ results['resource_accounting']={
  'cost':'Coefficient move + golden add for Fibonacci step; arithmetic C uses existing golden quaternion tick; no FF or timing measured'}
 results['limitations']=['No RTL or silicon test performed','Unbounded Fibonacci values exceed fixed-width storage eventually; must track overflow or select modular/scale semantics','Commuting operators mathematically do not imply both perform in one free physical cycle','Reference-magnitude alone does not reveal general arbitrary golden quaternion payloads']
 assert all(v['passes']==trials for v in results['tests'].values() if 'trials' in v)
-out='/mnt/data/iam_native_fibonacci_evolution_results.json'
+out=str(Path(__file__).resolve().parents[1]/'results/iam_native_fibonacci_evolution_results.json')
 with open(out,'w') as f:json.dump(results,f,indent=2)
 print(json.dumps(results,indent=2))

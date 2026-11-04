@@ -9,7 +9,7 @@ sudo python3 -m pip install -r requirements.txt
 sudo python3 scripts/run_checks.py
 ```
 
-The runner uses per-experiment timeouts, records exit status and never quietly upgrades a timed-out test to PASS. The benchmark scripts use deterministic seeds where specified. Their output JSON is retained alongside source for audit. Some scripts use imports of sibling files and are run with the appropriate experiment directory as CWD.
+Use `sudo python3 scripts/run_checks.py --extended` to include the expensive symbolic unknown-time injection and dual-projection cases. The runner uses per-experiment timeouts, records exit status and never quietly upgrades a timed-out test to PASS. The benchmark scripts use deterministic seeds where specified. Their output JSON is retained alongside source for audit. Some scripts use imports of sibling files and are run with the appropriate experiment directory as CWD.
 
 ## 2. Carrier-native RTL (no upstream dependencies)
 

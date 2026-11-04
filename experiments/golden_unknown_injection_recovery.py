@@ -8,6 +8,7 @@ A scalar signed real-component observer is a proposed augmentation, NOT
 presently wired to injected golden payload in magnitude_cpu.sv or memory_top.sv.
 """
 from __future__ import annotations
+from pathlib import Path
 import json, random
 from collections import Counter
 import sympy as s
@@ -112,4 +113,4 @@ result={
 'caveat':'Mathematical model only: magnitude_cpu.sv compares fixed carrier coordinates, not payload; RTL not modified or verified on FPGA.'
 }
 print(json.dumps(result,indent=2))
-with open('/mnt/data/golden_unknown_injection_recovery_results.json','w') as f:json.dump(result,f,indent=2)
+with open(str(Path(__file__).resolve().parents[1]/'results/golden_unknown_injection_recovery_results.json'),'w') as f:json.dump(result,f,indent=2)

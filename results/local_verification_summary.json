@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-04",
+  "status": "PARTIAL_FRESH_REPRODUCTION",
+  "fresh_completed": [
+    "golden coordinate (3.67s)",
+    "native Fibonacci evolution (24.28s)",
+    "single-pair bounded-width oracle (1.3s)",
+    "replicated-120 oracle (3.43s)",
+    "carrier-native-120 oracle (separately executed and passed)"
+  ],
+  "archived_results": "Other JSON outputs retained from prior runs; extended symbolic cases not rerun to completion during packaging",
+  "rtl_simulated": false,
+  "fpga_synthesized": false,
+  "github_pushed": false
+}

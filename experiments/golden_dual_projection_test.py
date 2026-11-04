@@ -1,7 +1,8 @@
+from pathlib import Path
 #!/usr/bin/env python3
 """Second signed channel against exact gold quaternion tick, separate from silicon RTL."""
 import contextlib,io,runpy,random,json
-with contextlib.redirect_stdout(io.StringIO()): d=runpy.run_path('/mnt/data/golden_unknown_injection_recovery.py')
+with contextlib.redirect_stdout(io.StringIO()): d=runpy.run_path(str(Path(__file__).with_name('golden_unknown_injection_recovery.py')))
 s=d['s'];C=d['C'];CP=d['CP'];simp=d['simp'];T=d['T'];rng=random.Random(1212)
 I=s.eye(4)
 for chans in [[0],[0,1],[0,1,2]]:

@@ -50,7 +50,7 @@ for k in range(16):
 # Cross-reference the mathematical compatibility of Fibonacci with actual
 # golden_tick generator constants as encoded in the existing exact model.
 import sys
-sys.path.insert(0,'/mnt/data')
+sys.path.insert(0,str(Path(__file__).resolve().parents[3]/'experiments'))
 from golden_fib_coordinate_test import (sample_quaternion,tick,qadd)
 for _ in range(200):
     a,b=sample_quaternion(rng),sample_quaternion(rng)
@@ -61,5 +61,5 @@ out={'status':'PASS','scope':'Python behavioral model ONLY; HDL NOT run', 'width
  'Fixed-width 32-bit signed golden coefficient pairs with explicit dyadic exponent',
  'Unsupported result is rejected rather than silently wrapped',
  'Full RTL simulation, synthesis, resource costs and silicon unverified']}
-Path('/mnt/data/iam_fib_rtl/python/rtl_transition_model_results.json').write_text(json.dumps(out,indent=2))
+Path(__file__).with_name('rtl_transition_model_results.json').write_text(json.dumps(out,indent=2))
 print(json.dumps(out,indent=2))

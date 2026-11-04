@@ -2,13 +2,14 @@
 
 Uses exact Q(phi) arithmetic and the g5,g6 RTL constants from the companion
 existing test module. No RTL is instantiated or synthesized.
-Run: python /mnt/data/iam_hybrid_fib_benchmark.py
+Run: python experiments/iam_hybrid_fib_benchmark.py
 """
 from __future__ import annotations
+from pathlib import Path
 from random import Random
 from collections import Counter
 import json, sys
-sys.path.insert(0, '/mnt/data')
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from golden_fib_coordinate_test import (
  G,Z,ONE,PHI,I,J,K,L,BASIS,SCHEDULES,tick,evolve,qadd,qneg,qscale,
  qdot,rank,invert,observer_matrix,observation,matvec,
@@ -118,6 +119,6 @@ def all_tests():
 
 if __name__=='__main__':
     result=all_tests()
-    output='/mnt/data/iam_hybrid_fib_benchmark_results.json'
+    output=str(Path(__file__).resolve().parents[1]/'results/iam_hybrid_fib_benchmark_results.json')
     with open(output,'w') as f:json.dump(result,f,indent=2)
     print(json.dumps(result,indent=2))

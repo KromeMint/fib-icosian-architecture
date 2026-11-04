@@ -1,3 +1,4 @@
+from pathlib import Path
 #!/usr/bin/env python3
 """Independent exact golden-pair model of golden_tick and injected memory.
 Sources: rtl/golden_tick.sv, rtl/golden_qmul.sv, compiler/string_carrier_bridge.py.
@@ -115,6 +116,6 @@ def test():
     return result
 if __name__=='__main__':
     result=test()
-    p='/mnt/data/icosian_compute_memory_joint_results.json'
+    p=str(Path(__file__).resolve().parents[1]/'results/icosian_compute_memory_joint_results.json')
     with open(p,'w') as f:json.dump(result,f,indent=2)
     print(json.dumps(result,indent=2))
