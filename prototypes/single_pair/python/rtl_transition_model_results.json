@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "Python behavioral model ONLY; HDL NOT run",
+  "width": 32,
+  "checks": {
+    "forward": 2000,
+    "reverse": 2000,
+    "overflow": 16,
+    "unequal_scales": 1748,
+    "recurrence": 200
+  },
+  "notes": [
+    "Fixed-width 32-bit signed golden coefficient pairs with explicit dyadic exponent",
+    "Unsupported result is rejected rather than silently wrapped",
+    "Full RTL simulation, synthesis, resource costs and silicon unverified"
+  ]
+}

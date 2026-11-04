@@ -1,0 +1,107 @@
+{
+  "type": "independent exact software model, NOT RTL/silicon",
+  "arithmetic": "Q(phi) exact rational golden coefficients, repo g5/g6",
+  "counts": {
+    "payload_trials": 120,
+    "arithmetic_nontrivial": 120,
+    "fold15": 120,
+    "recall30": 120,
+    "reconstruction": 120,
+    "exact_string_syndrome": 120,
+    "observed_zero_preinjection": 120,
+    "persist_30_after_injection": 120
+  },
+  "failures": [],
+  "four_tick_observability_determinant": "1/8 - sqrt(5)/8",
+  "rank_3": 3,
+  "rank_4": 4,
+  "squared_readout_sign_blind": true,
+  "sample": {
+    "injection_tick": 17,
+    "initial_payload": [
+      [
+        "-1",
+        "1"
+      ],
+      [
+        "1",
+        "3"
+      ],
+      [
+        "-4",
+        "-1"
+      ],
+      [
+        "2",
+        "-4"
+      ]
+    ],
+    "injected_delta": [
+      [
+        "4",
+        "-3"
+      ],
+      [
+        "3",
+        "2"
+      ],
+      [
+        "-4",
+        "3"
+      ],
+      [
+        "-2",
+        "4"
+      ]
+    ],
+    "first_four_signed_reference_residuals": [
+      [
+        "4",
+        "-3"
+      ],
+      [
+        "3",
+        "-4"
+      ],
+      [
+        "1/2",
+        "3"
+      ],
+      [
+        "9/2",
+        "-6"
+      ]
+    ],
+    "reconstructed_delta": [
+      "5/2 - 3*sqrt(5)/2",
+      "sqrt(5) + 4",
+      "-5/2 + 3*sqrt(5)/2",
+      "2*sqrt(5)"
+    ],
+    "full_state_at_injection_plus_30": [
+      [
+        "4",
+        "-3"
+      ],
+      [
+        "3",
+        "2"
+      ],
+      [
+        "-4",
+        "3"
+      ],
+      [
+        "-2",
+        "4"
+      ]
+    ]
+  },
+  "notes": [
+    "Signed payload readout is a proposed instrument: magnitude_cpu currently compares fixed geometry, not dynamic payload.",
+    "No RTL simulator installed; this test does not demonstrate synthesized timing, area, power or chip-level co-resident integration.",
+    "A full, known signed reference and known injection start are used for reconstruction; unannounced injection-time ambiguity is not addressed.",
+    "The golden data uses unbounded rational coefficients; fixed RTL word-width overflow must be tested separately.",
+    "30-tick return is recovery of a derived state, not 30 independently writable history frames."
+  ]
+}

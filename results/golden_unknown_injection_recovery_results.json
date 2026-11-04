@@ -1,0 +1,112 @@
+{
+  "operator_source": "rtl/golden_tick.sv from KromeMint/icosian-lattice-computer",
+  "observer": "signed real golden coefficient / signed quaternion projection (proposed external sensor)",
+  "det_observability": "1/8 - sqrt(5)/8",
+  "rank_first_three": 3,
+  "fold15": true,
+  "period30": true,
+  "sample": {
+    "injection_time": 9,
+    "true_eta": [
+      "3/2 - sqrt(5)/2",
+      "sqrt(5)/2 + 3/2",
+      "-sqrt(5)/2 - 1/2",
+      "2 - sqrt(5)"
+    ],
+    "candidate_times": [
+      9
+    ],
+    "recovery_exact": true
+  },
+  "random_trials": 60,
+  "number_of_candidate_times_histogram": {
+    "1": 55,
+    "2": 4,
+    "3": 1
+  },
+  "missed_true": [],
+  "ambiguous_first_examples": [
+    {
+      "trial": 9,
+      "actual_tau": 26,
+      "candidates": 2,
+      "times": [
+        26,
+        27
+      ]
+    },
+    {
+      "trial": 16,
+      "actual_tau": 12,
+      "candidates": 2,
+      "times": [
+        11,
+        12
+      ]
+    },
+    {
+      "trial": 23,
+      "actual_tau": 9,
+      "candidates": 2,
+      "times": [
+        9,
+        10
+      ]
+    },
+    {
+      "trial": 42,
+      "actual_tau": 14,
+      "candidates": 2,
+      "times": [
+        14,
+        15
+      ]
+    },
+    {
+      "trial": 56,
+      "actual_tau": 12,
+      "candidates": 3,
+      "times": [
+        11,
+        12,
+        13
+      ]
+    }
+  ],
+  "adversarial_zero_initial_readout": {
+    "true_tau": 12,
+    "true_eta": [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    "times": [
+      12,
+      13
+    ],
+    "candidate_eta": [
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "1/4 - sqrt(5)/4",
+        "-sqrt(5)/4 - 1/4",
+        "-1/2",
+        "0"
+      ]
+    ]
+  },
+  "double_injection": {
+    "injection_times": [
+      8,
+      15
+    ],
+    "single_injection_candidates": 0,
+    "note": "single impulse model intentionally misspecified for two injected impulses"
+  },
+  "caveat": "Mathematical model only: magnitude_cpu.sv compares fixed carrier coordinates, not payload; RTL not modified or verified on FPGA."
+}

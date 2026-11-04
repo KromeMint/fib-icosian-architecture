@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+obj_dir/
+obj_*/
+*.vcd
+*.fst
+*.log
+*.jou
+*.str
+*.cache
+.Xil/
+*.bit
+*.dcp
+.vivado/
+.venv/
+venv/

@@ -1,0 +1,46 @@
+{
+  "fixed_center_4_ticks": {
+    "rank": 4,
+    "observations_per_quaternion": 4,
+    "elapsed_ticks": 4,
+    "trials": 60,
+    "reconstruction_errors": 0,
+    "fold_recall_errors": 0
+  },
+  "movable_4_anchors_1_tick": {
+    "rank": 4,
+    "observations_per_quaternion": 4,
+    "elapsed_ticks": 1,
+    "trials": 60,
+    "reconstruction_errors": 0,
+    "fold_recall_errors": 0
+  },
+  "hybrid_2_anchors_2_ticks": {
+    "rank": 4,
+    "observations_per_quaternion": 4,
+    "elapsed_ticks": 2,
+    "trials": 60,
+    "reconstruction_errors": 0,
+    "fold_recall_errors": 0
+  },
+  "fibonacci_5_word_string": {
+    "trials": 60,
+    "arbitrary_seed_quaternions": 2,
+    "word_count": 5,
+    "independent_goldfield_components": 8,
+    "general_unconstrained_goldfield_components": 20,
+    "observations_for_exact_recovery_with_known_recurrence": 8,
+    "observations_independent_words_without_recurrence": 20,
+    "reconstruction_errors": 0,
+    "valid_recurrence_errors": 0,
+    "deliberate_corruptions_detected": 60,
+    "out_of_model_sequences_rejected": 60,
+    "note": "The 8-vs-20 reduction is valid only when both encoder and decoder know the recurrence. It is not extra independent memory."
+  },
+  "magnitude_only_antipodal_blind": {
+    "pass": true
+  },
+  "phi_tuned_string_zero_residual": {
+    "pass": true
+  }
+}

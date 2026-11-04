@@ -1,0 +1,16 @@
+{
+  "test": "120-node Fibonacci golden-quaternion exact algebraic oracle",
+  "node_count": 120,
+  "pair_registers": 240,
+  "golden_field_coefficients_per_pair": 16,
+  "total_golden_field_coefficients": 1920,
+  "fold_15_pair_checks": 120,
+  "recall_30_pair_checks": 120,
+  "fib_forward_reverse_lanes": 120,
+  "combined_fib_tick_return_lanes": 120,
+  "isolated_overwrite_unchanged_lanes": 119,
+  "fib_geometric_commutation_lanes": 120,
+  "sequence_regeneration_lanes": 120,
+  "rtl_simulation_executed": false,
+  "note": "Exact mathematical oracle, not proof of bounded-width RTL, timing, resource usage, or hardware."
+}

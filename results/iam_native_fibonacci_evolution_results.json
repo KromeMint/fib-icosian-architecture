@@ -1,0 +1,52 @@
+{
+  "model": "Exact Q(phi) software model with rtl/golden_tick.sv constants",
+  "tests": {
+    "fibonacci_two_quaternion_native_step": {
+      "passes": 100,
+      "trials": 100
+    },
+    "native_step_invertibility": {
+      "passes": 100,
+      "trials": 100
+    },
+    "commutes_with_geometric_tick": {
+      "passes": 100,
+      "trials": 100
+    },
+    "geometric_fold_and_recall": {
+      "passes": 100,
+      "trials": 100
+    },
+    "phi_eigenmode": {
+      "passes": 100,
+      "trials": 100
+    },
+    "interleaved_native_transport": {
+      "passes": 100,
+      "trials": 100
+    },
+    "string_residual_detects_fault": {
+      "passes": 100,
+      "trials": 100
+    },
+    "single_quaternion_packed_integer_fib": {
+      "passes": 100,
+      "trials": 100
+    },
+    "30_period_tick_alone_cannot_generate_unbounded_fibonacci": {
+      "passes": true
+    }
+  },
+  "limitations": [
+    "No RTL or silicon test performed",
+    "Unbounded Fibonacci values exceed fixed-width storage eventually; must track overflow or select modular/scale semantics",
+    "Commuting operators mathematically do not imply both perform in one free physical cycle",
+    "Reference-magnitude alone does not reveal general arbitrary golden quaternion payloads"
+  ],
+  "resource_accounting": {
+    "general_golden_quaternion_fib_state": "Two independent golden quaternion states (16 Z[phi] scalar coefficients total); no new independent storage created",
+    "restricted_integer_seed_pair": "One golden quaternion stores a pair of integer-coefficient quaternions as a+b*phi; arithmetic is reversible without coefficient overflow",
+    "phi_eigenmode": "One golden quaternion evolves by phi multiplication; only one constrained Fibonacci family rather than arbitrary two-seed family",
+    "cost": "Coefficient move + golden add for Fibonacci step; arithmetic C uses existing golden quaternion tick; no FF or timing measured"
+  }
+}

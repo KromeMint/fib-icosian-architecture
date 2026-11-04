@@ -1,0 +1,100 @@
+{
+  "model": "exact Q(phi) golden quaternion arithmetic; generator constants from rtl/golden_tick.sv",
+  "trials": 24,
+  "words_per_fib_string": 6,
+  "not_measured": "FPGA LUT/FF area, timing, power and new RTL functionality",
+  "fixed_center_4_ticks": {
+    "scalar_observations_per_independent_quaternion": 4,
+    "observable_rank": 4,
+    "distinct_temporal_ticks": 4,
+    "parallel_anchor_ports_needed_for_stated_latency": 1,
+    "minimum_time_slots_if_enough_ports": 4,
+    "read_accesses_if_one_observation_port": 4,
+    "golden_field_components_independent_for_fib_string": 8,
+    "golden_field_components_unconstrained": 24,
+    "seed_observations_for_string": 8,
+    "unconstrained_observations_for_string": 24,
+    "failures": {
+      "unchanged_after_compute": 0,
+      "failed_30_tick_recall": 0,
+      "failed_15_tick_fold": 0,
+      "failed_seed_string_recovery": 0,
+      "failed_fib_constraint": 0,
+      "fault_location_failure": 0,
+      "fault_value_failure": 0,
+      "silent_corruption": 0
+    },
+    "successful_trials": 24,
+    "passes": true
+  },
+  "movable_4_anchors_1_tick": {
+    "scalar_observations_per_independent_quaternion": 4,
+    "observable_rank": 4,
+    "distinct_temporal_ticks": 1,
+    "parallel_anchor_ports_needed_for_stated_latency": 4,
+    "minimum_time_slots_if_enough_ports": 1,
+    "read_accesses_if_one_observation_port": 4,
+    "golden_field_components_independent_for_fib_string": 8,
+    "golden_field_components_unconstrained": 24,
+    "seed_observations_for_string": 8,
+    "unconstrained_observations_for_string": 24,
+    "failures": {
+      "unchanged_after_compute": 0,
+      "failed_30_tick_recall": 0,
+      "failed_15_tick_fold": 0,
+      "failed_seed_string_recovery": 0,
+      "failed_fib_constraint": 0,
+      "fault_location_failure": 0,
+      "fault_value_failure": 0,
+      "silent_corruption": 0
+    },
+    "successful_trials": 24,
+    "passes": true
+  },
+  "hybrid_2_anchors_2_ticks": {
+    "scalar_observations_per_independent_quaternion": 4,
+    "observable_rank": 4,
+    "distinct_temporal_ticks": 2,
+    "parallel_anchor_ports_needed_for_stated_latency": 2,
+    "minimum_time_slots_if_enough_ports": 2,
+    "read_accesses_if_one_observation_port": 4,
+    "golden_field_components_independent_for_fib_string": 8,
+    "golden_field_components_unconstrained": 24,
+    "seed_observations_for_string": 8,
+    "unconstrained_observations_for_string": 24,
+    "failures": {
+      "unchanged_after_compute": 0,
+      "failed_30_tick_recall": 0,
+      "failed_15_tick_fold": 0,
+      "failed_seed_string_recovery": 0,
+      "failed_fib_constraint": 0,
+      "fault_location_failure": 0,
+      "fault_value_failure": 0,
+      "silent_corruption": 0
+    },
+    "successful_trials": 24,
+    "passes": true
+  },
+  "fib_tick_commutation": {
+    "failures": 0,
+    "trials": 24
+  },
+  "phi_tuned_relation": {
+    "clean_residual_failures": 0,
+    "injected_faults_undetected": 0
+  },
+  "negative_control": {
+    "unconstrained_strings_not_reconstructible_from_2_seeds": 24,
+    "trials": 24
+  },
+  "interpretation": {
+    "seed_vs_unconstrained_representation_reduction": 0.6666666666666667,
+    "one_port_read_accesses_all_schedules": 4,
+    "does_not_demonstrate_speedup": true,
+    "stored_independent_entropy_not_amplified": true,
+    "literal_memory_storage": "Software arrays retain both independent seed quaternions; generated words are derived, not additional independent writable storage",
+    "known_recurrence_assumed": true,
+    "known_injection_epoch_not_tested_here": true,
+    "new_hardware_rtl_co_resident_tested": false
+  }
+}

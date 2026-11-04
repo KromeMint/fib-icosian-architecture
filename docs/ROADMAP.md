@@ -1,0 +1,11 @@
+# Engineering roadmap and release gates
+
+**Gate A — functional proof:** compile all three RTL variants, run benches under Verilator, exercise W=16/32, confirm overflow reject, scale correction, read/hold, invalidation, 30-cycle reference mapping, and independent seed cases.
+
+**Gate B — integrated signed dynamic correlation:** expose runtime payload/reference golden signed dot; implement reference anchor select and unknown-time injection decoder; test sign, antipode, ambiguity and multiple faults. Keep magnitude classes separate from signed coefficients.
+
+**Gate C — fair area:** compare equivalent useful semantics under fixed platform/constraints. Separate 120 independent state pairs from four recurrence-constrained strings. Experiment with one, two and four shared chiral units and readout ports. Report register, LUT, BRAM, DSP, latency and fmax.
+
+**Gate D — physical KV260:** pin tool and board versions, build bitstream, capture IO and timing traces, collect thermal/power measurement including idle baseline. Archive source SHA, XDC and reports.
+
+**Gate E — memory capability:** define independently writable information and reconstruction oracle; quantify capacity versus seed redundancy and error model. Do not multiply distinguishable trajectories to imply more stored entropy.
