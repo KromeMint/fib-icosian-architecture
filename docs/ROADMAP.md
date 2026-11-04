@@ -13,3 +13,7 @@
 ## Current experimental candidate — compact registered seed decoder (2026-11-04)
 
 See [`../prototypes/seed_decoder_120/`](../prototypes/seed_decoder_120/). Next, translate the verified direct Fibonacci index/depth rule into *clocked* RTL, separately account for integer multiplication, fast doubling latency and overflow, use an actual movable signed-payload correlation datapath, and synthesize against the full 120-node materialized reference at equal read rates. Preserve the distinction between recoverable correlated data and independently writable words. Current artifact is an exact Python model, not timing-verified RTL.
+
+## Injection milestone
+
+Tested sparse point and propagated injections in the exact Python decoder. A proposed register-based RTL implementation has been added at `prototypes/seed_decoder_rtl/rtl/iam_seed_decoder120_inject.sv`, awaiting HDL compilation, simulator validation, overflow/corner stress, and area/timing comparison. The current combinational binomial correction is a reference, not an optimized FPGA design.

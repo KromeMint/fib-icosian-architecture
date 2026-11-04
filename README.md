@@ -87,3 +87,7 @@ This is an independent **private research staging project** derived from work in
 ## Follow-up: seed-registered arbitrary node/depth decoder (2026-11-04)
 
 The [seed_decoder_120 model](prototypes/seed_decoder_120/) tests a more compact representation of the same recurrence-constrained four-loop workload: eight golden-quaternion seeds plus four index offsets, arbitrary-node and arbitrary finite-difference depth queries, one-off or propagated edits, and movable **payload** correlation. A direct `tree_fast` read uses `Δ^k Q(i)=Q(i-k)` for unmodified strings; sparse corrections are computed analytically. Deterministic Python tests verify 148,800 tree cells and 9,600 arbitrary physical-node reads, with edited and sign-sensitive controls. The 2,068-bit base count excludes datapath and injection memory and is not an arbitrary-data capacity claim. **No hardware area or timing is asserted.**
+
+## 2026-11-04: sparse injected-state experiment
+
+The [new injection model and RTL candidate](prototypes/seed_decoder_rtl/INJECTION.md) implement point and Fibonacci-propagated injection with exact finite-difference reconstruction and movable signed correlation. Python tested: 93,000 tree cells and 6,000 edited node reads, no assertion failures. **RTL is authored but not simulated; no synthesis or FPGA measurements are claimed.**
