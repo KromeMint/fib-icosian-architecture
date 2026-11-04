@@ -21,3 +21,7 @@ Tested sparse point and propagated injections in the exact Python decoder. A pro
 ### Next validation gate: HDL execution
 
 Run the two supplied `prototypes/seed_decoder_rtl/tb/` testbenches against the common injection-capable core and seed-only adapter. Only after simulator checks pass should synthesis measure area, timing and energy, and should comparisons be made at equal read throughput. Current verification is exact Python semantics only.
+
+### Next measurement gate — serial injection decoder v2
+
+Compile and simulate the [serial injected decoder](../prototypes/seed_decoder_serial/), fix defects, establish randomized RTL-vs-Python equivalence, then synthesize and compare equal-precision, equal-query-throughput area and power against the combinational injection engine and 120-word materialized baseline. Mathematical-model checks alone are insufficient for timing/area/power conclusions.

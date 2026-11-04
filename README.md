@@ -95,3 +95,7 @@ The [new injection model and RTL candidate](prototypes/seed_decoder_rtl/INJECTIO
 ### Seed-only clocked RTL integration
 
 The [`seed_decoder_rtl`](prototypes/seed_decoder_rtl/) directory now includes both an injection-capable candidate and a seed-only wrapper with matching interface and separate testbench. **Both await HDL compilation and simulation; the recorded Python validation is not RTL execution.**
+
+## Sequential injection-correction candidate (2026-11-04)
+
+A [serial sparse-injection decoder](prototypes/seed_decoder_serial/) replaces unrolled binomial correction with one 64-bit difference-subtraction microstep per clock. The exact Python oracle passed 27,900 correction cases and 2,752,800 scalar microsteps. The correction can require 495 microcycles; **this RTL candidate is not yet HDL-simulated or synthesized**.

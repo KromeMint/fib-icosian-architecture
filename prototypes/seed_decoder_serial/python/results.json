@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "model": "Python scalar microsteps, NOT RTL simulation",
+  "checks": {
+    "cases": 27900,
+    "microsteps": 2752800,
+    "tree_cells": 465,
+    "random_quaternion_trials": 120
+  },
+  "max_correction_microsteps": 495,
+  "rtl_compiled": false,
+  "rtl_simulated": false,
+  "synthesized": false
+}
