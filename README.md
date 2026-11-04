@@ -99,3 +99,7 @@ The [`seed_decoder_rtl`](prototypes/seed_decoder_rtl/) directory now includes bo
 ## Sequential injection-correction candidate (2026-11-04)
 
 A [serial sparse-injection decoder](prototypes/seed_decoder_serial/) replaces unrolled binomial correction with one 64-bit difference-subtraction microstep per clock. The exact Python oracle passed 27,900 correction cases and 2,752,800 scalar microsteps. The correction can require 495 microcycles; **this RTL candidate is not yet HDL-simulated or synthesized**.
+
+## Prime integration benchmark M0 — software baseline
+
+The [M0 wheel-30 carrier-mapping benchmark](benchmarks/prime_carrier_m0/) independently verifies all primes below 10k, 100k and 1M using the canonical 120-node carrier permutation. It runs entirely in Python and does **not** use Fibonacci seed decoding for primality or measure KV260 prime-finding throughput.

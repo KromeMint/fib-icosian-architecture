@@ -1,0 +1,46 @@
+{
+  "name": "M0 120-node carrier-mapped wheel-30 prime counting",
+  "status": "PASS",
+  "source": "deterministic Python execution, original run 2026-11-04",
+  "hardware_executed": false,
+  "fibonacci_primality_executed": false,
+  "samples": [
+    {
+      "limit_exclusive": 10000,
+      "prime_count": 1229,
+      "exact_match": true,
+      "carrier_median_seconds": 0.004679325999973116,
+      "carrier_candidates_per_sec": 2137060,
+      "reference_seconds": 0.00030892400002358045,
+      "reference_candidates_per_sec": 32370421
+    },
+    {
+      "limit_exclusive": 100000,
+      "prime_count": 9592,
+      "exact_match": true,
+      "carrier_median_seconds": 0.068350156000065,
+      "carrier_candidates_per_sec": 1463054,
+      "reference_seconds": 0.002829017999943062,
+      "reference_candidates_per_sec": 35347955
+    },
+    {
+      "limit_exclusive": 1000000,
+      "prime_count": 78498,
+      "exact_match": true,
+      "carrier_median_seconds": 1.1337336849999247,
+      "carrier_candidates_per_sec": 882041,
+      "reference_seconds": 0.028298439999957736,
+      "reference_candidates_per_sec": 35337637,
+      "native_rejected": 733332,
+      "carried_rejected": 74855,
+      "final_tested": 191810
+    }
+  ],
+  "limitations": [
+    "No Verilator/FPGA data",
+    "No power measurements",
+    "Fibonacci decoder not used for primality",
+    "Virtual carrier addressing only",
+    "Timing samples reflect one host and algorithm choices"
+  ]
+}

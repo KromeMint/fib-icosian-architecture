@@ -25,3 +25,7 @@ Run the two supplied `prototypes/seed_decoder_rtl/tb/` testbenches against the c
 ### Next measurement gate — serial injection decoder v2
 
 Compile and simulate the [serial injected decoder](../prototypes/seed_decoder_serial/), fix defects, establish randomized RTL-vs-Python equivalence, then synthesize and compare equal-precision, equal-query-throughput area and power against the combinational injection engine and 120-word materialized baseline. Mathematical-model checks alone are insufficient for timing/area/power conclusions.
+
+### Prime performance readiness gate (M0)
+
+Software correctness baseline: [benchmarks/prime_carrier_m0/](../benchmarks/prime_carrier_m0/), exact prime lists to 1M. NEXT: real clocked wheel-30 candidate filter linked to the 120-node carrier/registered seed interface, RTL simulation with independent prime oracle, and matched FPGA synthesis + measured watts. Do not use Python candidates/s as FPGA performance or proof that Fibonacci accelerates prime testing.
