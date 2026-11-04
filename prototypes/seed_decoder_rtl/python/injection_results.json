@@ -1,0 +1,21 @@
+{
+  "verdict": "PASS",
+  "kind": "exact Python oracle for sparse injections; not HDL simulation",
+  "checks": {
+    "trials": 100,
+    "point_reads": 3000,
+    "propagated_reads": 3000,
+    "tree": 93000,
+    "correlation": 1200,
+    "boundary": 200
+  },
+  "failures": 0,
+  "method": "independently materialize both edit modes; compare every finite forward-difference cell, every changed payload, and signed correlations; input RNG seed 20261104",
+  "limitations": [
+    "one edit record per lane",
+    "RTL not compiled or simulated",
+    "no synthesis/timing/FPGA results",
+    "edit state consumes additional physical bits",
+    "not arbitrary-data compression"
+  ]
+}
