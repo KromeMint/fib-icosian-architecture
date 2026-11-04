@@ -17,3 +17,7 @@ See [`../prototypes/seed_decoder_120/`](../prototypes/seed_decoder_120/). Next, 
 ## Injection milestone
 
 Tested sparse point and propagated injections in the exact Python decoder. A proposed register-based RTL implementation has been added at `prototypes/seed_decoder_rtl/rtl/iam_seed_decoder120_inject.sv`, awaiting HDL compilation, simulator validation, overflow/corner stress, and area/timing comparison. The current combinational binomial correction is a reference, not an optimized FPGA design.
+
+### Next validation gate: HDL execution
+
+Run the two supplied `prototypes/seed_decoder_rtl/tb/` testbenches against the common injection-capable core and seed-only adapter. Only after simulator checks pass should synthesis measure area, timing and energy, and should comparisons be made at equal read throughput. Current verification is exact Python semantics only.

@@ -91,3 +91,7 @@ The [seed_decoder_120 model](prototypes/seed_decoder_120/) tests a more compact 
 ## 2026-11-04: sparse injected-state experiment
 
 The [new injection model and RTL candidate](prototypes/seed_decoder_rtl/INJECTION.md) implement point and Fibonacci-propagated injection with exact finite-difference reconstruction and movable signed correlation. Python tested: 93,000 tree cells and 6,000 edited node reads, no assertion failures. **RTL is authored but not simulated; no synthesis or FPGA measurements are claimed.**
+
+### Seed-only clocked RTL integration
+
+The [`seed_decoder_rtl`](prototypes/seed_decoder_rtl/) directory now includes both an injection-capable candidate and a seed-only wrapper with matching interface and separate testbench. **Both await HDL compilation and simulation; the recorded Python validation is not RTL execution.**
