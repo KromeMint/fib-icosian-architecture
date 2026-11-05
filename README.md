@@ -103,3 +103,7 @@ A [serial sparse-injection decoder](prototypes/seed_decoder_serial/) replaces un
 ## Prime integration benchmark M0 — software baseline
 
 The [M0 wheel-30 carrier-mapping benchmark](benchmarks/prime_carrier_m0/) independently verifies all primes below 10k, 100k and 1M using the canonical 120-node carrier permutation. It runs entirely in Python and does **not** use Fibonacci seed decoding for primality or measure KV260 prime-finding throughput.
+
+## HAILO Task 2: measured serial RTL latency (2026-11-05)
+
+HAILO reported 30/30 exact cycle-count matches for the serial decoder: `L(k)=(k+1)+(k+1)(k+2)/2+10`. At depths 0, 10, and 29, the full valid queries require 12, 87 and 505 cycles, respectively. Early invalid address/window rejection takes 4 cycles; depth-29 overflow takes 500 cycles. Valid non-overflow query timing does not depend on edit presence; error/overflow timing **does** differ, so the full interface is not constant-time. This is Verilator measurement as reported by HAILO, not Jip's independent simulation or a physical FPGA benchmark. See [cycle census](prototypes/seed_decoder_serial/TASK2_LATENCY.md) and [full depth table](prototypes/seed_decoder_serial/python/task2_latency.json).

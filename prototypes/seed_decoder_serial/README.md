@@ -24,3 +24,7 @@ The simulation commands have not been executed in this environment. Use them as 
 One edit record per lane is not arbitrary independent-node storage. Overflow is flagged for output golden coefficients outside signed 32-bit range. The signed golden dot is between reconstructed payloads, not the previous static-icosian five-class geometric magnitude reader.
 
 **Next gate:** compile, simulate and resolve RTL defects; verify against randomized independent Python vectors; synthesize serial and combinational designs at equal precision and throughput; measure LUT/FF/DSP/BRAM and critical path on KV260 before any physical claims.
+
+## HAILO's first cycle-level RTL measurements
+
+For valid non-overflowing depth-k requests, HAILO measured `(k+1)+(k+1)(k+2)/2+10` cycles, exact for all depths 0..29: 12 cycles at depth 0, 87 at 10, 505 at 29. Invalid node/window: 4 cycles; overflow at depth 29: 500 cycles. See [the measured state census](TASK2_LATENCY.md). These are **HAILO-reported RTL simulation results**, not FPGA timing; raw logs remain pending.

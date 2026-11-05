@@ -1,0 +1,188 @@
+{
+  "source": "HAILO Task 2 measurement reported by Captain; raw test log pending",
+  "verified_by_assistant": false,
+  "tool": "Verilator",
+  "date": "2026-11-05",
+  "valid_query_latency": {
+    "formula": "(k+1)+(k+1)*(k+2)/2+10",
+    "match_all_depths_0_through_29": true,
+    "max_reported_residual": 0,
+    "reference_points": {
+      "depth_0": 12,
+      "depth_10": 87,
+      "depth_29": 505
+    },
+    "all_depths_predicted_from_reported_formula": [
+      {
+        "depth": 0,
+        "target_correction_cycles": 2,
+        "full_query_cycles": 12
+      },
+      {
+        "depth": 1,
+        "target_correction_cycles": 5,
+        "full_query_cycles": 15
+      },
+      {
+        "depth": 2,
+        "target_correction_cycles": 9,
+        "full_query_cycles": 19
+      },
+      {
+        "depth": 3,
+        "target_correction_cycles": 14,
+        "full_query_cycles": 24
+      },
+      {
+        "depth": 4,
+        "target_correction_cycles": 20,
+        "full_query_cycles": 30
+      },
+      {
+        "depth": 5,
+        "target_correction_cycles": 27,
+        "full_query_cycles": 37
+      },
+      {
+        "depth": 6,
+        "target_correction_cycles": 35,
+        "full_query_cycles": 45
+      },
+      {
+        "depth": 7,
+        "target_correction_cycles": 44,
+        "full_query_cycles": 54
+      },
+      {
+        "depth": 8,
+        "target_correction_cycles": 54,
+        "full_query_cycles": 64
+      },
+      {
+        "depth": 9,
+        "target_correction_cycles": 65,
+        "full_query_cycles": 75
+      },
+      {
+        "depth": 10,
+        "target_correction_cycles": 77,
+        "full_query_cycles": 87
+      },
+      {
+        "depth": 11,
+        "target_correction_cycles": 90,
+        "full_query_cycles": 100
+      },
+      {
+        "depth": 12,
+        "target_correction_cycles": 104,
+        "full_query_cycles": 114
+      },
+      {
+        "depth": 13,
+        "target_correction_cycles": 119,
+        "full_query_cycles": 129
+      },
+      {
+        "depth": 14,
+        "target_correction_cycles": 135,
+        "full_query_cycles": 145
+      },
+      {
+        "depth": 15,
+        "target_correction_cycles": 152,
+        "full_query_cycles": 162
+      },
+      {
+        "depth": 16,
+        "target_correction_cycles": 170,
+        "full_query_cycles": 180
+      },
+      {
+        "depth": 17,
+        "target_correction_cycles": 189,
+        "full_query_cycles": 199
+      },
+      {
+        "depth": 18,
+        "target_correction_cycles": 209,
+        "full_query_cycles": 219
+      },
+      {
+        "depth": 19,
+        "target_correction_cycles": 230,
+        "full_query_cycles": 240
+      },
+      {
+        "depth": 20,
+        "target_correction_cycles": 252,
+        "full_query_cycles": 262
+      },
+      {
+        "depth": 21,
+        "target_correction_cycles": 275,
+        "full_query_cycles": 285
+      },
+      {
+        "depth": 22,
+        "target_correction_cycles": 299,
+        "full_query_cycles": 309
+      },
+      {
+        "depth": 23,
+        "target_correction_cycles": 324,
+        "full_query_cycles": 334
+      },
+      {
+        "depth": 24,
+        "target_correction_cycles": 350,
+        "full_query_cycles": 360
+      },
+      {
+        "depth": 25,
+        "target_correction_cycles": 377,
+        "full_query_cycles": 387
+      },
+      {
+        "depth": 26,
+        "target_correction_cycles": 405,
+        "full_query_cycles": 415
+      },
+      {
+        "depth": 27,
+        "target_correction_cycles": 434,
+        "full_query_cycles": 444
+      },
+      {
+        "depth": 28,
+        "target_correction_cycles": 464,
+        "full_query_cycles": 474
+      },
+      {
+        "depth": 29,
+        "target_correction_cycles": 495,
+        "full_query_cycles": 505
+      }
+    ]
+  },
+  "state_census": {
+    "IDLE": 2,
+    "SELECT": 2,
+    "FINISH": 2,
+    "anchor_SAMPLE_DIFF": 2,
+    "DOT": 1,
+    "RESP": 1,
+    "total": 10
+  },
+  "exception_paths": {
+    "invalid_node_cycles": 4,
+    "depth_overrun_cycles": 4,
+    "overflow_depth_29_cycles": 500
+  },
+  "caveats": [
+    "Raw logs and exact test harness commands have not yet been committed.",
+    "Data-independent time applies to valid non-overflowing queries, not error/overflow paths.",
+    "No hardware synthesis, FPGA timing or joules per query measured.",
+    "Queries do not overlap; throughput upper bound under sustained valid workload is fclk/L(k), not a measured fclk."
+  ]
+}

@@ -33,3 +33,7 @@ The values above were taken from locally retained run records. Check them by inv
 ## Known coverage gaps
 
 The carrier-native RTL uses asynchronous read, ROM indexing and per-cycle variable addressing. Tools may synthesize costly mux logic instead of BRAM. Its paired golden transport is not integrated. The coefficient adders are necessary physical logic. No extra entropy, independent addressable memory, universal arithmetic throughput, or self-certification of arbitrary payload is implied by the successful oracles.
+
+## New RTL evidence, 2026-11-05 (reported by HAILO)
+
+HAILO reports successful nominal Verilator testbench runs for seed-only, combinational injection, serial injection and carrier-native 120. Further reports Task-2 serial-decoder state census matching `L(k)=(k+1)+(k+1)(k+2)/2+10` with zero residual at every depth 0..29. Invalid node/window: 4 cycles; depth-29 overflow: 500. Jip has not independently rerun these tests and raw logs are still pending. **Prior static text stating that RTL had never been simulated is historical and superseded by these reports**, but no synthesized FPGA claim follows. The separately reported carrier fault-control failure (FAIL=113) remains to be explained.

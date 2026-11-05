@@ -29,3 +29,7 @@ Compile and simulate the [serial injected decoder](../prototypes/seed_decoder_se
 ### Prime performance readiness gate (M0)
 
 Software correctness baseline: [benchmarks/prime_carrier_m0/](../benchmarks/prime_carrier_m0/), exact prime lists to 1M. NEXT: real clocked wheel-30 candidate filter linked to the 120-node carrier/registered seed interface, RTL simulation with independent prime oracle, and matched FPGA synthesis + measured watts. Do not use Python candidates/s as FPGA performance or proof that Fibonacci accelerates prime testing.
+
+### 2026-11-05 Task 2 completed: RTL cycle census reported
+
+Serial query latency is exactly quadratic in depth, with 505-cycle worst-case valid depth 29; HAILO measured all 30 depths and the ten-cycle FSM overhead. Next: raw log archival, fault-control triage, randomized RTL-vs-Python equivalence, and synthesizing serial vs combinational vs materialized implementations with equal work per second. Be careful that valid-query timing is data-independent but overflow/error paths are shorter.
