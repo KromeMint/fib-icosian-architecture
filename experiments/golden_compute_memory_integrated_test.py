@@ -26,7 +26,7 @@ def qmul(a,b):
     w,x,y,z=a; W,X,Y,Z=b
     return (sub(sub(sub(mul(w,W),mul(x,X)),mul(y,Y)),mul(z,Z)),
             sub(add(add(mul(w,X),mul(x,W)),mul(y,Z)),mul(z,Y)),
-            add(sub(add(mul(w,Y),mul(y,W)),mul(z,X)),neg(mul(x,Z))),
+            add(sub(add(mul(w,Y),mul(y,W)),mul(x,Z)),mul(z,X)),
             add(sub(add(mul(w,Z),mul(x,Y)),mul(y,X)),mul(z,W)))
 # Exact generators (numerator pairs over 2) from golden_tick.sv
 g5=tuple(sc(x,F(1,2)) for x in (G(0,-1),G(-1),G(1,-1),G()))
@@ -40,6 +40,17 @@ def serial(q):return [[str(x[0]),str(x[1])] for x in q]
 # Represent exact observability matrix in QQ(sqrt(5)) via rational pairs.
 phi=(1+sp.sqrt(5))/2
 def number(x):return sp.Rational(x[0].numerator,x[0].denominator)+sp.Rational(x[1].numerator,x[1].denominator)*phi
+# Critical Hamilton orientation and associativity gates (historical j-sign defect).
+basis_one,basis_i,basis_j,basis_k=[basis(j) for j in range(4)]
+assert qmul(basis_i,basis_j)==basis_k
+assert qmul(basis_i,basis_k)==qneg(basis_j)
+assert qmul(basis_k,basis_i)==basis_j
+assert all(qmul(q,q)==qneg(basis_one) for q in (basis_i,basis_j,basis_k))
+assert all(qmul(qmul(a,b),c)==qmul(a,qmul(b,c))
+           for a in (basis_one,basis_i,basis_j,basis_k)
+           for b in (basis_one,basis_i,basis_j,basis_k)
+           for c in (basis_one,basis_i,basis_j,basis_k))
+print("PASS independent basis-orientation and 64 associativity gates")
 B=[basis(j) for j in range(4)]
 obs_rows=[]
 for t in range(4):
