@@ -1,0 +1,20 @@
+name: Verified golden compute memory repair
+on:
+  push:
+    branches:
+      - 'repair/quaternion-j-and-verification-2026-11-16'
+  workflow_dispatch:
+jobs:
+  exact-experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'sympy>=1.12,<2'
+      - name: Corrected golden quaternion compute-memory and signed recovery
+        run: python -B experiments/golden_compute_memory_integrated_test.py
+      - name: Independent canonical compute-memory reference
+        run: python -B experiments/icosian_compute_memory_joint_test.py
